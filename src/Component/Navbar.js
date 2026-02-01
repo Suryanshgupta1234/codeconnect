@@ -12,7 +12,7 @@ export default function Navbar() {
                         alt="logo"
                         style={{ height: '60px', width: 'auto', marginRight: '15px',objectFit: 'contain' }}
                     />
-                    <span className="fw-bold fs-4 text-light">CodeConnect</span>
+                    <span className="fw-bold fs-5 text-light">CodeConnect</span>
                 </a>
                 <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                     <span className="navbar-toggler-icon"></span>
